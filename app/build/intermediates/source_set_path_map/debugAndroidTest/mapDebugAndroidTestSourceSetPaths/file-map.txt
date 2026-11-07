@@ -1,0 +1,4 @@
+it.blacktiger.test.app-androidTest-0 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\generated\res\resValues\androidTest\debug
+it.blacktiger.test.app-mergeDebugAndroidTestResources-1 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+it.blacktiger.test.app-mergeDebugAndroidTestResources-2 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+it.blacktiger.test.app-debugAndroidTest-3 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

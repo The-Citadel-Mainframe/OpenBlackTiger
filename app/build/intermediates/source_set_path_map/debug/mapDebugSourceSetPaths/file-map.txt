@@ -1,0 +1,7 @@
+it.blacktiger.app-pngs-0 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\generated\res\pngs\debug
+it.blacktiger.app-resValues-1 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\generated\res\resValues\debug
+it.blacktiger.app-packageDebugResources-2 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+it.blacktiger.app-packageDebugResources-3 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+it.blacktiger.app-debug-4 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\build\intermediates\merged_res\debug\mergeDebugResources
+it.blacktiger.app-debug-5 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\src\debug\res
+it.blacktiger.app-main-6 C:\Users\Hely\Desktop\Black Tiger - Android Porting\app\src\main\res
